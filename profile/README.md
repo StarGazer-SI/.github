@@ -1,7 +1,7 @@
 
 <div align="center">
 
-    # StarGazer SI 
+# StarGazer SI 
 
 </div>
 
