@@ -1,6 +1,8 @@
 
-<div style="center">
+<div align="center">
+
     # StarGazer SI 
+
 </div>
 
 A collection of sub modules which is manage by Rem, an agent orchestrator.
